@@ -60,7 +60,7 @@ TEXTO_DE_AJUDA = """
 ║    fat <n>          Fatorial                             ║
 ║    pow <b> <e>      Potência: base ^ expoente            ║
 ║                                                          ║
-║  CONTROLE                                               ║
+║  CONTROLE                                                ║
 ║    ajuda / help     Mostra este menu                     ║
 ║    limpar / clear   Limpa o histórico da sessão          ║
 ║    historico        Exibe histórico de cálculos          ║
